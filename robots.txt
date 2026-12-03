@@ -1,0 +1,7 @@
+# Черновик: сайт закрыт от индексации. Перед запуском заменить на:
+#   User-agent: *
+#   Allow: /
+#   Disallow: /_brief/
+#   Sitemap: https://ДОМЕН/sitemap.xml
+User-agent: *
+Disallow: /
